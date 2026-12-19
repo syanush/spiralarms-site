@@ -1,6 +1,6 @@
 # spiralarms.dev
 
-Static brand site for SpiralArms (trade name of Serguei Yanush, JDG). Plain HTML + CSS,
+Static brand site for SpiralArms (brand of Serguei Yanush, JDG; the CEIDG business name is "Serguei Yanush"). Plain HTML + CSS,
 no JS, no cookies, no external fonts or trackers — keep it that way or update
 `privacy.html` (both EN and PL sections).
 

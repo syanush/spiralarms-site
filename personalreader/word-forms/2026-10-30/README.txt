@@ -6,8 +6,8 @@ hundojn -> hundo). They are Morfologik dictionaries, used by PersonalReader for 
 
 Source: English Wiktionary (https://en.wiktionary.org/), by its contributors, in the extract that
 kaikki.org (https://kaikki.org/dictionary/) made with Wiktextract by Tatu Ylonen, dated 2026-10-30.
-Changes: only words and their base forms were kept; the regular Esperanto endings and Latin -que, -ne and
--ve were added.
+Changes: only words and their base forms were kept; the regular Esperanto endings, Latin -que, -ne and -ve,
+and Latin spellings with u for v (uirum) and j for i (jam) were added.
 
 License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0),
 https://creativecommons.org/licenses/by-sa/4.0/

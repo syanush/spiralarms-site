@@ -1,0 +1,5 @@
+fsa.dict.separator=+
+fsa.dict.encoding=utf-8
+fsa.dict.encoder=SUFFIX
+fsa.dict.author=Wiktionary contributors; extracted by kaikki.org (Wiktextract)
+fsa.dict.license=CC BY-SA 4.0

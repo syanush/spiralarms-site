@@ -23,123 +23,201 @@
 
   <main class="wrap">
     <article lang="en">
-      <h1>PersonalReader privacy policy</h1>
-      <p class="updated">Last updated: 23 December 2026</p>
-
-      <p>This policy explains what PersonalReader for Android does with your data. It applies to the PersonalReader app distributed through Google Play (package <code>dev.spiralarms.personalreader</code>), published by Serguei Yanush under the SpiralArms brand. It is separate from the <a href="../privacy.html">SpiralArms website privacy policy</a>, which covers visits to spiralarms.dev and email to us.</p>
-
-      <h2>Developer and contact</h2>
-      <p>PersonalReader is published under the <strong>SpiralArms</strong> brand by Serguei Yanush, sole proprietor, ul. Wasilkowska 47A/16, 15-117 Białystok, Poland, NIP PL9662167614, REGON 523092610. Email: <a href="mailto:contact@spiralarms.dev">contact@spiralarms.dev</a>.</p>
-
-      <h2>In short</h2>
-      <ul>
-        <li>PersonalReader has no account, no developer server, no analytics, no crash-reporting software, no advertising and no tracking libraries.</li>
-        <li>Your books, notes, reading positions, dictionaries and settings stay on your device. We never receive them.</li>
-        <li>The app contacts other services only when you ask it to, such as AI notes, translation, Wiktionary lookups, catalogs or dictionary downloads. Those requests go directly to the service you chose.</li>
-        <li>API keys you save are encrypted on your device and are never copied into the reading folder or backups.</li>
-        <li>Android's automatic backup and device-to-device transfer are disabled for the app's private data.</li>
-      </ul>
-
-      <h2>Data kept on your device</h2>
-      <p><strong>Reading and app data.</strong> In the app's private storage the app keeps your library and reading history (up to 100 recent books) and where their files are, your reading and listening positions, bookmarks, annotations (quotes, notes and the app's placement data), reading and behavior preferences, AI prompts, models, addresses and translation choices, your catalog list, dictionary lists, dictionary order and settings, Read aloud settings (engine, voices and speeds), private copies of the dictionaries and word forms you added, search indexes for up to eight recently searched books, and the last dictionary pronunciation played.</p>
-      <p><strong>API keys.</strong> Keys you enter for AI providers are stored encrypted with AES-GCM under a key held by Android Keystore, in a file separate from your settings. They can be removed in <strong>Settings → AI</strong>. They are never written into the reading folder or included in backups.</p>
-      <p><strong>Diagnostics.</strong> The app writes a local log of ids, types, counts, durations and failure reasons, rotated at about 512 KB plus one older file. It contains no book text, titles, file paths or keys. It is never uploaded; system logging (Logcat) may be read by you or by tools you enable on your device.</p>
-      <p><strong>Older versions.</strong> Data left by PersonalReader versions older than 0.8 (old TXT files, sidecars, history and preferences) stays in private storage, is neither read nor migrated, and is removed only when you clear the app's storage or uninstall it.</p>
-      <p><strong>Protection.</strong> App-private files rely on Android's app sandbox and your device's protection (screen lock and device encryption). Only API keys have additional app-level encryption. Books, notes, dictionaries and settings are not separately encrypted, and the app has no app lock: anyone who can unlock your device can read them. The page you are reading may appear in Android's recent-apps preview. We do not have access to these files and cannot read them remotely.</p>
-      <p><strong>Backup and device transfer.</strong> The app opts out of Android's cloud backup and device-to-device transfer for all of its private storage. Make your own copy before changing phones or uninstalling, as described in the app's Help (<em>Your data</em>). Some manufacturers' transfer tools can behave differently from Android's own transfer; do not rely on them.</p>
-
-      <h2>Data outside private storage</h2>
-      <p>These items are in shared storage or under another app's control. Anyone or any app with access can read them, your storage provider may sync them, and several of them remain after PersonalReader is uninstalled.</p>
-      <ul>
-        <li><strong>Reading folder</strong> (<strong>Settings → Reading folder</strong>): a copy of your reading environment in a folder you choose, suggested at <code>Documents/PersonalReader/</code>. It holds downloaded books, history and preferences, per-book annotation files (notes and quotes), private dictionary copies and their lookup order, saved catalog and dictionary lists, and safe AI preferences and prompts. It omits API keys, unsafe addresses, local file grants and books opened from outside the app. Keep secrets out of notes and prompts stored there. The app explains this before it writes into a folder; you can stop using or delete the folder in Files at any time.</li>
-        <li><strong>Downloads</strong>: books downloaded from catalogs are saved in <strong>Downloads/PersonalReader/</strong>, where they stay visible to you and other apps. Removing a catalog does not erase its books. Delete them in Files if you no longer want them; uninstalling the app does not delete them.</li>
-        <li><strong>Files opened from other apps</strong>: books and dictionaries you open from a file manager, cloud storage or another document provider stay with that provider. The app keeps a read grant to open them and metadata about them (its library entry and reading records); the originals are controlled by you and that provider. Exported annotations, imported files and <code>.dictlist</code> files are written or read where you choose.</li>
-        <li><strong>Clipboard, sharing and exports</strong>: text you copy, share or export goes to Android's clipboard, to the app you pick in the share sheet, or to the document you choose. Those apps and locations handle it under their own terms.</li>
-        <li><strong>Read aloud</strong>: when you use the phone's voice, the spoken sentences, language, voice and speed go to the on-device text-to-speech engine you chose (only offline voices are offered). The engine is a separate app on your device. A recorded narration being played makes the book title available to Android's media controls, notification and lock screen.</li>
-        <li><strong>Feedback and links</strong>: <strong>Feedback</strong> opens your own email app with an empty body to <a href="mailto:contact@spiralarms.dev">contact@spiralarms.dev</a>; nothing is sent until you send it. Links to our website open in your browser, where the <a href="../privacy.html">website privacy policy</a> applies.</li>
-      </ul>
-
-      <h2>When the app contacts other services</h2>
-      <p>All network use is started by you, for example by asking for an AI note, translating, looking up a word, browsing a catalog or adding a dictionary. All requests use HTTPS; the app blocks cleartext traffic.</p>
-      <table>
-        <thead>
-          <tr><th>When you use</th><th>What is sent</th><th>Recipient</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>AI notes, Ask AI, or Translate with a model</td>
-            <td>Model name, your API key (in a request header), the prompt, your selected text and the surrounding passage, the book title and language, a description of other text such as a note, the target language for translation, and matching excerpts from part or all of the book when the prompt asks for them</td>
-            <td>The provider you configured: Anthropic, or an OpenAI-compatible address such as Gemini, Groq, Mistral, OpenRouter, a custom HTTPS address or a local server you run</td>
-          </tr>
-          <tr>
-            <td>Testing a key or choosing a model</td>
-            <td>A fixed short test exchange, or an authenticated request for the provider's model list</td>
-            <td>The same provider</td>
-          </tr>
-          <tr>
-            <td>Translate with MyMemory</td>
-            <td>The selected words (up to 500 bytes) and the source and target languages in the request address</td>
-            <td>MyMemory (<code>api.mymemory.translated.net</code>)</td>
-          </tr>
-          <tr>
-            <td>Look up and base forms</td>
-            <td>The looked-up word or words</td>
-            <td>Wiktionary (<code>&lt;language&gt;.wiktionary.org</code>, or the English Wiktionary as a fallback)</td>
-          </tr>
-          <tr>
-            <td>Browsing catalogs</td>
-            <td>Feed, description, search terms, cover and book download requests</td>
-            <td>Your catalogs and the servers they link to</td>
-          </tr>
-          <tr>
-            <td>Adding dictionaries, lists or word forms</td>
-            <td>List, directory, archive and file requests</td>
-            <td>The hosts you enter or that a list names, GitHub (<code>raw.githubusercontent.com</code>), Maven Central (<code>repo1.maven.org</code>) or our website (<code>spiralarms.dev</code>) for word forms</td>
-          </tr>
-        </tbody>
-      </table>
-      <p>As with any internet request, the recipient also sees your connection's IP address, the time, the requested path and parameters, and request headers such as User-Agent. One action can make several follow-up requests, for example redirects, loading a cover, or retrying a lookup in another Wiktionary edition.</p>
-      <p>Each recipient is a separate service with its own terms and privacy policy. We do not operate these services, do not receive a copy of what you send them, and cannot delete data held by them. Please read their policies before sending text from your books, notes or messages. Because the book text you send can be personal, your provider's terms decide how it is retained and used.</p>
-
-      <h2>Sharing and recipients</h2>
-      <p>We do not sell personal data and do not share it with anyone for advertising or marketing. The recipients of your data are:</p>
-      <ul>
-        <li>the services you choose to contact, listed above;</li>
-        <li>apps and locations you pick, such as your browser, email app, text-to-speech engine, share target, clipboard, storage folder, download location or document provider;</li>
-        <li>Google Play, which distributes the app and processes installation and usage data under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. The app includes no Google analytics, advertising, crash-reporting or tracking libraries; and</li>
-        <li>our email provider and us, if you choose to write to <a href="mailto:contact@spiralarms.dev">contact@spiralarms.dev</a>.</li>
-      </ul>
-      <p><strong>Support email.</strong> If you write to us, we process your email address, the content of your message and any data you choose to include in order to reply. Legal basis: our legitimate interest in answering inquiries (Art. 6(1)(f) GDPR), or steps taken at your request before entering into a contract (Art. 6(1)(b) GDPR). We keep correspondence as long as needed to handle your matter and, where relevant, until claims related to it become time-barred. Please do not send API keys, passwords or private notes by email.</p>
-
-      <h2>Security</h2>
-      <ul>
-        <li>Network requests use HTTPS (TLS); the app refuses cleartext traffic.</li>
-        <li>API keys are encrypted at rest with AES-GCM under a non-exportable Android Keystore key. Keys are sent only to the provider they belong to, in the request header, and are not written to logs.</li>
-        <li>Scripts and network access from book content are blocked. The reader disables cookies and DOM storage and serves local content without caching; the dictionary article view blocks network loads and disables DOM storage, file and content access.</li>
-        <li>The diagnostic log contains no book text, titles, paths or keys, and is never uploaded.</li>
-        <li>App-private files are protected by Android's app sandbox and device protection, as described above. Files in the reading folder, Downloads and other shared locations are not protected by the app.</li>
-      </ul>
-
-      <h2>Retention and deletion</h2>
-      <ul>
-        <li><strong>Private app data</strong> stays on your device until you remove it in the app, clear the app's storage or uninstall the app. Removing a dictionary deletes its private copy; removing a key deletes it; deleting a note or bookmark removes it from the book's file. Reading history keeps the 100 most recent books; older entries leave the list, but their annotation files stay in private storage until you clear the app's storage or uninstall it. Data from versions older than 0.8 behaves the same way. Cached search indexes and pronunciation clips are pruned, overwritten or evicted by Android.</li>
-        <li><strong>Outside private storage</strong>, the reading folder, Downloads/PersonalReader, exports and files opened from other apps are not removed by uninstalling PersonalReader, and the app cannot delete them after it is removed. Delete them in Files or in the app that holds them. The reading folder and downloaded books remain until you delete them.</li>
-        <li><strong>Third-party services</strong> keep what you send them under their own policies. We hold no copy and cannot delete it for you; contact the provider or service.</li>
-        <li><strong>Support email</strong> is kept as described above.</li>
-      </ul>
-
-      <h2>Your rights</h2>
-      <p>Where data protection law applies to us, you have the right to access your personal data, to have it corrected or erased, to restrict its processing, to data portability and to object to processing based on legitimate interest. Write to <a href="mailto:contact@spiralarms.dev">contact@spiralarms.dev</a> to exercise these rights. You may also lodge a complaint with the President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych, ul. Stawki 2, 00-193 Warszawa, Poland). We do not use automated decision-making or profiling.</p>
-      <p>Most of the data described in this policy never reaches us: it is on your device or with the services you chose. You can view, export or delete it directly in the app and in Android's settings; for data sent to a provider or other service, contact that service.</p>
-
-      <h2>International transfers</h2>
-      <p>We do not transfer your app data. When you send data to a provider, catalog, dictionary host or other service you chose, that service processes it in the countries where it operates, under its own terms and safeguards.</p>
-
-      <h2>Children</h2>
-      <p>PersonalReader is not directed to children. It has no accounts, advertising or social features, and we do not knowingly collect personal data from children. Books you open are your own files, and you choose whether to use optional features that contact other services. If you believe a child has sent us personal data by email, contact us so we can delete it.</p>
-
-      <h2>Changes</h2>
-      <p>We will update this page when our practices change. The date at the top shows the latest version.</p>
+<h1>PersonalReader privacy policy</h1>
+<p class="updated">Last updated: 25 December 2026</p>
+<p>This policy explains what PersonalReader for Android does with your data. It applies to the PersonalReader app
+distributed through Google Play (package <code>dev.spiralarms.personalreader</code>), published by Serguei Yanush under the
+SpiralArms brand. It is separate from the
+<a href="https://spiralarms.dev/privacy.html">SpiralArms website privacy policy</a>, which covers visits to spiralarms.dev and
+email to us.</p>
+<h2>Developer and contact</h2>
+<p>PersonalReader is published under the <strong>SpiralArms</strong> brand by Serguei Yanush, sole proprietor,
+ul. Wasilkowska 47A/16, 15-117 Białystok, Poland, NIP PL9662167614, REGON 523092610.
+Email: <a href="mailto:contact@spiralarms.dev">contact@spiralarms.dev</a>.</p>
+<h2>In short</h2>
+<ul>
+<li>PersonalReader has no account, no developer server, no analytics, no crash-reporting software, no advertising
+and no tracking libraries.</li>
+<li>Your books, notes, reading positions, dictionaries and settings stay on your device. We never receive them.</li>
+<li>The app contacts other services only when you ask it to, such as AI notes, translation, Wiktionary lookups,
+catalogs or dictionary downloads. Those requests go directly to the service you chose.</li>
+<li>API keys you save are encrypted on your device and are never copied into the reading folder or backups.</li>
+<li>Android's automatic backup and device-to-device transfer are disabled for the app's private data.</li>
+</ul>
+<h2>Data kept on your device</h2>
+<p><strong>Reading and app data.</strong> In the app's private storage the app keeps your library and reading history (up to 100
+recent books) and where their files are, your reading and listening positions, bookmarks, annotations (quotes,
+notes and the app's placement data), reading and behavior preferences, AI prompts, models, addresses and
+translation choices, your catalog list, dictionary lists, dictionary order and settings, Read aloud settings
+(engine, voices and speeds), private copies of the dictionaries you added and of downloaded word forms, search indexes for up to
+eight recently searched books, and the last dictionary pronunciation played.</p>
+<p><strong>API keys.</strong> Keys you enter for AI providers are stored encrypted with AES-GCM under a key held by Android
+Keystore, in a file separate from your settings. They can be removed in <strong>Settings → AI</strong>. They are never written
+into the reading folder or included in backups.</p>
+<p><strong>Diagnostics.</strong> The app writes a local log of ids, types, counts, durations and failure reasons, rotated at about
+512 KB plus one older file. It contains no book text, titles, file paths or keys. It is never uploaded; system
+logging (Logcat) may be read by you or by tools you enable on your device.</p>
+<p><strong>Older versions.</strong> Data left by PersonalReader versions older than 0.8 (old TXT files, sidecars, history and
+preferences) stays in private storage, is neither read nor migrated, and is removed only when you clear the app's
+storage or uninstall it.</p>
+<p><strong>Protection.</strong> App-private files rely on Android's app sandbox and your device's protection (screen lock and
+device encryption). Only API keys have additional app-level encryption. Books, notes, dictionaries and settings
+are not separately encrypted, and the app has no app lock: anyone who can unlock your device can read them. The
+page you are reading may appear in Android's recent-apps preview. We do not have access to these files and cannot
+read them remotely.</p>
+<p><strong>Backup and device transfer.</strong> The app opts out of Android's cloud backup and device-to-device transfer for all
+of its private storage. Make your own copy before changing phones or uninstalling, as described in the app's Help
+(<em>Your data</em>). Some manufacturers' transfer tools can behave differently from Android's own transfer; do not rely
+on them.</p>
+<h2>Data outside private storage</h2>
+<p>These items are in shared storage or under another app's control. Anyone or any app with access can read them,
+your storage provider may sync them, and several of them remain after PersonalReader is uninstalled.</p>
+<ul>
+<li><strong>Reading folder</strong> (<strong>Settings → Reading folder</strong>): a copy of your reading environment in a folder you choose,
+suggested at <code>Documents/PersonalReader/</code>. It holds downloaded books, history and preferences, per-book annotation
+files (notes and quotes), private dictionary copies and their lookup order, saved catalog and dictionary lists,
+and safe AI preferences and prompts. It omits API keys, unsafe addresses, local file grants and books opened
+from outside the app. Keep secrets out of notes and prompts stored there. The app explains this before it writes
+into a folder; you can stop using or delete the folder in Files at any time.</li>
+<li><strong>Downloads</strong>: books downloaded from catalogs are saved in <strong>Downloads/PersonalReader/</strong>, where they stay
+visible to you and other apps. Removing a catalog does not erase its books. Delete them in Files if you no
+longer want them; uninstalling the app does not delete them.</li>
+<li><strong>Files opened from other apps</strong>: books and dictionaries you open from a file manager, cloud storage or another
+document provider stay with that provider. The app keeps a read grant to open them and metadata about them (its
+library entry and reading records); the originals are controlled by you and that provider. Exported annotations,
+imported files and <code>.dictlist</code> files are written or read where you choose.</li>
+<li><strong>Clipboard, sharing and exports</strong>: text you copy, share or export goes to Android's clipboard, to the app you
+pick in the share sheet, or to the document you choose. Those apps and locations handle it under their own
+terms.</li>
+<li><strong>Read aloud</strong>: when you use the phone's voice, the spoken sentences, language, voice and speed go to the
+on-device text-to-speech engine you chose (only offline voices are offered). The engine is a separate app on
+your device. A recorded narration being played makes the book title available to Android's media controls,
+notification and lock screen.</li>
+<li><strong>Feedback and links</strong>: <strong>Feedback</strong> opens your own email app with an empty body to
+<code>contact@spiralarms.dev</code>; nothing is sent until you send it. Links to our website open in your browser, where
+the <a href="https://spiralarms.dev/privacy.html">website privacy policy</a> applies.</li>
+</ul>
+<h2>When the app contacts other services</h2>
+<p>All network use is started by you, for example by asking for an AI note, translating, looking up a word, browsing
+a catalog or adding a dictionary. One download can start without a question, and only if you allowed it: with
+<strong>Always download word forms</strong> on, Look up gets the word forms of a new language by itself. All requests use HTTPS; the app blocks cleartext traffic.</p>
+<table>
+<thead>
+<tr>
+<th>When you use</th>
+<th>What is sent</th>
+<th>Recipient</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI notes, Ask AI, or Translate with a model</td>
+<td>Model name, your API key (in a request header), the prompt, your selected text and the surrounding passage, the book title and language, a description of other text such as a note, the target language for translation, and matching excerpts from part or all of the book when the prompt asks for them</td>
+<td>The provider you configured: Anthropic, or an OpenAI-compatible address such as Gemini, Groq, Mistral, OpenRouter, a custom HTTPS address or a local server you run</td>
+</tr>
+<tr>
+<td>Testing a key or choosing a model</td>
+<td>A fixed short test exchange, or an authenticated request for the provider's model list</td>
+<td>The same provider</td>
+</tr>
+<tr>
+<td>Translate with MyMemory</td>
+<td>The selected words (up to 500 bytes) and the source and target languages in the request address</td>
+<td>MyMemory (<code>api.mymemory.translated.net</code>)</td>
+</tr>
+<tr>
+<td>Look up and base forms</td>
+<td>The looked-up word or words</td>
+<td>Wiktionary (<code>&lt;language&gt;.wiktionary.org</code>, or the English Wiktionary as a fallback)</td>
+</tr>
+<tr>
+<td>Browsing catalogs</td>
+<td>Feed, description, search terms, cover and book download requests</td>
+<td>Your catalogs and the servers they link to</td>
+</tr>
+<tr>
+<td>Adding dictionaries or lists</td>
+<td>List, directory, archive and file requests</td>
+<td>The hosts you enter or that a list names</td>
+</tr>
+<tr>
+<td>Word forms for Look up, after you agree or once you allow it for every language</td>
+<td>A request for the file of the language, without the word you looked up</td>
+<td>GitHub (<code>raw.githubusercontent.com</code>), Maven Central (<code>repo1.maven.org</code>) or our website (<code>spiralarms.dev</code>), depending on the language</td>
+</tr>
+</tbody>
+</table>
+<p>As with any internet request, the recipient also sees your connection's IP address, the time, the requested path
+and parameters, and request headers such as User-Agent. One action can make several follow-up requests, for
+example redirects, loading a cover, or retrying a lookup in another Wiktionary edition.</p>
+<p>Each recipient is a separate service with its own terms and privacy policy. We do not operate these services, do
+not receive a copy of what you send them, and cannot delete data held by them. Please read their policies before
+sending text from your books, notes or messages. Because the book text you send can be personal, your provider's
+terms decide how it is retained and used.</p>
+<h2>Sharing and recipients</h2>
+<p>We do not sell personal data and do not share it with anyone for advertising or marketing. The recipients of your
+data are:</p>
+<ul>
+<li>the services you choose to contact, listed above;</li>
+<li>apps and locations you pick, such as your browser, email app, text-to-speech engine, share target, clipboard,
+storage folder, download location or document provider;</li>
+<li>Google Play, which distributes the app and processes installation and usage data under
+<a href="https://policies.google.com/privacy">Google's privacy policy</a>. The app includes no Google analytics,
+advertising, crash-reporting or tracking libraries; and</li>
+<li>our email provider and us, if you choose to write to <code>contact@spiralarms.dev</code>.</li>
+</ul>
+<p><strong>Support email.</strong> If you write to us, we process your email address, the content of your message and any data you
+choose to include in order to reply. Legal basis: our legitimate interest in answering inquiries (Art. 6(1)(f)
+GDPR), or steps taken at your request before entering into a contract (Art. 6(1)(b) GDPR). We keep correspondence
+as long as needed to handle your matter and, where relevant, until claims related to it become time-barred.
+Please do not send API keys, passwords or private notes by email.</p>
+<h2>Security</h2>
+<ul>
+<li>Network requests use HTTPS (TLS); the app refuses cleartext traffic.</li>
+<li>API keys are encrypted at rest with AES-GCM under a non-exportable Android Keystore key. Keys are sent only to
+the provider they belong to, in the request header, and are not written to logs.</li>
+<li>Scripts and network access from book content are blocked. The reader disables cookies and DOM storage and
+serves local content without caching; the dictionary article view blocks network loads and disables DOM storage,
+file and content access.</li>
+<li>The diagnostic log contains no book text, titles, paths or keys, and is never uploaded.</li>
+<li>App-private files are protected by Android's app sandbox and device protection, as described above. Files in the
+reading folder, Downloads and other shared locations are not protected by the app.</li>
+</ul>
+<h2>Retention and deletion</h2>
+<ul>
+<li><strong>Private app data</strong> stays on your device until you remove it in the app, clear the app's storage or uninstall
+the app. Removing a dictionary deletes its private copy; removing a key deletes it; deleting a note or bookmark
+removes it from the book's file. Reading history keeps the 100 most recent books; older entries leave the list,
+but their annotation files stay in private storage until you clear the app's storage or uninstall it. Data from
+versions older than 0.8 behaves the same way. Cached search indexes and pronunciation clips are pruned,
+overwritten or evicted by Android.</li>
+<li><strong>Outside private storage</strong>, the reading folder, Downloads/PersonalReader, exports and files opened from other
+apps are not removed by uninstalling PersonalReader, and the app cannot delete them after it is removed. Delete
+them in Files or in the app that holds them. The reading folder and downloaded books remain until you delete
+them.</li>
+<li><strong>Third-party services</strong> keep what you send them under their own policies. We hold no copy and cannot delete
+it for you; contact the provider or service.</li>
+<li><strong>Support email</strong> is kept as described above.</li>
+</ul>
+<h2>Your rights</h2>
+<p>Where data protection law applies to us, you have the right to access your personal data, to have it corrected or
+erased, to restrict its processing, to data portability and to object to processing based on legitimate interest.
+Write to <a href="mailto:contact@spiralarms.dev">contact@spiralarms.dev</a> to exercise these rights. You may also lodge a
+complaint with the President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych,
+ul. Stawki 2, 00-193 Warszawa, Poland). We do not use automated decision-making or profiling.</p>
+<p>Most of the data described in this policy never reaches us: it is on your device or with the services you chose.
+You can view, export or delete it directly in the app and in Android's settings; for data sent to a provider or
+other service, contact that service.</p>
+<h2>International transfers</h2>
+<p>We do not transfer your app data. When you send data to a provider, catalog, dictionary host or other service you
+chose, that service processes it in the countries where it operates, under its own terms and safeguards.</p>
+<h2>Children</h2>
+<p>PersonalReader is not directed to children. It has no accounts, advertising or social features, and we do not
+knowingly collect personal data from children. Books you open are your own files, and you choose whether to use
+optional features that contact other services. If you believe a child has sent us personal data by email, contact
+us so we can delete it.</p>
+<h2>Changes</h2>
+<p>We will update this page when our practices change. The date at the top shows the latest version.</p>
     </article>
   </main>
 

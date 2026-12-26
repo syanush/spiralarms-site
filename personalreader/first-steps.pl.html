@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PersonalReader: pierwsze kroki — SpiralArms</title>
+  <meta name="description" content="PersonalReader to aplikacja na Androida do czytania książek w języku, którego się uczysz: słownik, tłumaczenie i notatki od razu na stronie. Od czego zacząć.">
+  <link rel="icon" href="../logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    article ol { padding-left: 1.4rem; }
+    article li { margin: 0.4rem 0; }
+    .pictures { display: flex; gap: 0.75rem; margin: 2rem 0 3rem; }
+    .pictures img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 0.75rem; }
+    .pictures a { flex: 1; }
+  </style>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="../"><img src="../logo.svg" alt="">SpiralArms</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p class="lang"><a href="first-steps.html" lang="en">English</a> · <a href="first-steps.ru.html" lang="ru">Русский</a> · Polski</p>
+    <section class="hero" style="margin-top: 0">
+      <h1>PersonalReader</h1>
+      <p>Aplikacja na Androida do czytania książek w języku, którego się uczysz. Każde słowo na stronie możesz sprawdzić w słowniku lub przetłumaczyć, a notatka zostanie między wierszami.</p>
+    </section>
+
+    <div class="pictures">
+      <a href="images/01-reading-with-notes.png"><img src="images/01-reading-with-notes.png" alt="Strona powieści z krótkimi notatkami nad słowami"></a>
+      <a href="images/02-look-up.png"><img src="images/02-look-up.png" alt="Karta Look up z hasłem ze słownika"></a>
+      <a href="images/03-translate.png"><img src="images/03-translate.png" alt="Karta Translate z tłumaczeniem zdania"></a>
+    </div>
+
+    <section style="margin-bottom: 3rem">
+      <h2>Jak dołączyć</h2>
+      <div class="card">
+        <p>PersonalReader jest w testach zamkniętych w Google Play. Aby dołączyć, napisz na <a href="mailto:contact@spiralarms.dev">contact@spiralarms.dev</a> z konta Google, którego używasz na telefonie.</p>
+      </div>
+    </section>
+
+    <article lang="pl">
+<h1>Pierwsze kroki</h1>
+<p>Czytaj książkę w języku, którego się uczysz, i sprawdzaj znaczenie każdego słowa od razu na stronie. Tutaj przeczytasz,
+od czego zacząć. Ważne są tylko dwa pierwsze kroki, pozostałe przydadzą się później.</p>
+<p>Menu aplikacji jest na razie po angielsku, dlatego nazwy przycisków podajemy tak, jak widać je na ekranie.</p>
+<h2>1. Otwórz książkę</h2>
+<p>Najszybciej jest wziąć darmową książkę z katalogu. Project Gutenberg i kilka innych katalogów są już na liście, a w
+części <strong>Suggested</strong> („Polecane”) znajdziesz katalogi z książkami po francusku, niemiecku, hiszpańsku, łacinie i w
+esperanto.</p>
+<p>Jeśli masz już książkę w telefonie (EPUB, FB2 lub MOBI), dotknij <strong>Open book</strong> („Otwórz książkę”) na pierwszym ekranie.</p>
+<h2>2. Sprawdź słowo w słowniku</h2>
+<p>Dotknij słowa w książce i przytrzymaj je, a potem wybierz <strong>Annotate</strong> („Dodaj notatkę”). Na karcie <strong>Look up</strong>
+(„Słownik”) pojawi się hasło ze słownika.</p>
+<p>W książce po francusku, niemiecku lub hiszpańsku aplikacja sama zaproponuje darmowy słownik przy pierwszym słowie. Dla
+innych języków korzysta z Wikisłownika, do czego potrzebny jest internet. Możesz też dodać własny słownik.</p>
+<h2>3. Przetłumacz zdanie</h2>
+<p>Zaznacz zdanie, dotknij <strong>Annotate</strong> i otwórz kartę <strong>Translate</strong> („Tłumaczenie”). Tłumaczenie jest darmowe i nie wymaga
+konta.</p>
+<h2>4. Zachowaj to, czego się uczysz</h2>
+<p>Napisz kilka słów w polu notatki nad kartami albo zaznacz fragment hasła i dotknij <strong>Use in note</strong> („Wstaw do notatki”).
+Przycisk <strong>Save</strong> („Zapisz”) doda notatkę do książki. Gdy wrócisz na tę stronę, notatka będzie widoczna nad słowami,
+które objaśnia.</p>
+<h2>5. Zapytaj AI, jeśli chcesz</h2>
+<p>Model AI może objaśnić idiom albo rozłożyć zdanie na części. Wszystko inne w aplikacji działa bez niego. Potrzebny jest
+klucz: długi kod, podobny do hasła, dzięki któremu aplikacja korzysta z modelu w Twoim imieniu. Darmowy klucz daje
+<strong>Groq</strong>:</p>
+<ol>
+<li>Otwórz <a href="https://console.groq.com/keys">console.groq.com/keys</a>, załóż konto, dotknij <strong>Create API Key</strong> i skopiuj
+klucz.</li>
+<li>W ustawieniach AI w aplikacji dotknij ołówka obok <strong>Groq (free tier)</strong>, wklej klucz w pole <strong>API key</strong> i dotknij
+<strong>Save</strong>.</li>
+<li>W książce zaznacz słowa, dotknij <strong>Annotate</strong> i otwórz kartę <strong>Prompt</strong> („Zapytanie”).</li>
+</ol>
+<p>Warto wiedzieć:</p>
+<ul>
+<li>Darmowe korzystanie ma limity. W grudniu 2026 roku Groq pozwalał na 100 pytań dziennie. Gdy się skończą, znów odpowie
+następnego dnia.</li>
+<li>Groq wymaga, aby użytkownik miał co najmniej 18 lat.</li>
+<li>Zaznaczone słowa, tekst wokół nich i tytuł książki trafiają do Groq. Do nas nie trafiają nigdy.</li>
+<li>Darmowe klucze mają też Google Gemini i Mistral. W Europie warunki Google są inne: przeczytaj je, zanim wybierzesz
+Gemini.</li>
+</ul>
+<h2>Co dalej</h2>
+<p>Wszystko inne opisuje przewodnik (po angielsku). Znajdziesz go, razem z angielską wersją tej strony, w
+<strong>≡ → Help</strong> („Pomoc”).</p>
+    </article>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <nav><a href="../">Home</a><a href="free-ai-key.html">Free AI key</a><a href="privacy.html">Privacy policy</a></nav>
+      <p>SpiralArms is a brand of Serguei Yanush, sole proprietor (jednoosobowa działalność gospodarcza) registered in CEIDG.</p>
+      <p>ul. Wasilkowska 47A/16, 15-117 Białystok, Poland · NIP: PL9662167614 · REGON: 523092610</p>
+      <p>© 2026 Serguei Yanush</p>
+    </div>
+  </footer>
+</body>
+</html>

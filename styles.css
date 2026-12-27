@@ -34,27 +34,9 @@ header, footer, .app nav { font-size: .9rem; }
 header { height: 6.5rem; justify-content: space-between; color: var(--ink); }
 header a, footer a, .app nav a { color: inherit; text-decoration: none; }
 header a:hover, footer a:hover, summary:hover, .app nav a:hover, .switch:hover { color: var(--peach); }
-.brand { gap: 1.1rem; font-size: 1.4rem; letter-spacing: -.04em; font-weight: 600; }
-/* The logo keeps its approved colors. A white star in a faint nebula keeps its dark blue visible on the sky. */
-.brand { --logo: 2.45rem; position: relative; isolation: isolate; }
-.brand img { width: var(--logo); }
-.brand::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  top: 50%;
-  left: calc(var(--logo) / 2);
-  width: calc(var(--logo) * 8);
-  height: calc(var(--logo) * 5);
-  translate: -50% -50%;
-  rotate: -24deg;
-  pointer-events: none;
-  background:
-    radial-gradient(circle calc(var(--logo) * .92), white 58%, #ffffff80 72%, #ffffff24 88%, transparent),
-    radial-gradient(closest-side, #f4ceab4d, #b9a5c926 45%, transparent),
-    radial-gradient(ellipse 34% 44% at 36% 42%, #7fb0dc4d, transparent),
-    radial-gradient(ellipse 32% 40% at 66% 60%, #5f8fd040, transparent);
-}
+.brand { gap: .75rem; font-size: 1.4rem; letter-spacing: -.04em; font-weight: 600; }
+/* The logo keeps its approved colors; the light disc keeps its dark blue visible on the sky. */
+.brand img { width: 2.9rem; padding: .42rem; border-radius: 50%; background: var(--ink); }
 .contact, .switch { gap: .55rem; min-height: 44px; }
 .contact { font-weight: 500; }
 .switch {
@@ -235,7 +217,8 @@ details p { margin: .4rem 0; }
   article th:first-child { width: 27%; }
 }
 @media (max-width: 520px) {
-  .brand { --logo: 2rem; gap: .85rem; font-size: 1.15rem; }
+  .brand { gap: .55rem; font-size: 1.15rem; }
+  .brand img { width: 2.4rem; padding: .34rem; }
   .contact span { display: none; }
   .contact { padding: 0 .4rem; }
   .switch::before { margin-inline: .2rem .55rem; }

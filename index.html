@@ -4,44 +4,64 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SpiralArms</title>
-  <meta name="description" content="SpiralArms — an independent software studio from Białystok, Poland, building small, focused apps.">
-  <link rel="icon" href="logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="SpiralArms — We’re an independent software studio based in Białystok, Poland. PersonalReader — Read books in a new language on Android. Look up words, translate sentences, and keep notes between the lines.">
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
 </head>
-<body>
-  <header class="site">
-    <div class="wrap">
-      <a class="brand" href="/"><img src="logo.svg" alt="">SpiralArms</a>
+<body class="home">
+  <header class="wrap">
+    <a class="brand" href="/"><img src="/logo.svg" alt="">SpiralArms</a>
+    <div class="tools">
+      <a class="contact" href="mailto:contact@spiralarms.dev" aria-label="Contact">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
+        <span>Contact</span>
+      </a>
+      <button class="switch" popovertarget="languages" aria-label="Language">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+        EN
+      </button>
+      <nav id="languages" popover aria-label="Language">
+        <a lang="en" hreflang="en" href="/" aria-current="page">English</a>
+        <a lang="pl" hreflang="pl" href="/index.pl.html">Polski</a>
+        <a lang="ru" hreflang="ru" href="/index.ru.html">Русский</a>
+      </nav>
     </div>
   </header>
 
   <main class="wrap">
     <div class="hero">
-      <h1>Small, carefully made software.</h1>
-      <p>SpiralArms is an independent studio building focused mobile and web apps — tools that do one job well and respect the people who use them.</p>
+      <h1>Simple apps, <em>made with care.</em></h1>
+      <p>We’re an independent software studio based in Białystok, Poland.</p>
     </div>
 
-    <section>
-      <h2>Apps</h2>
-      <p>Our first apps are in the works. They will be listed here, each with its own support and privacy information, before release.</p>
-    </section>
-
-    <section>
-      <h2>Contact</h2>
-      <div class="card">
-        <p><a href="mailto:contact@spiralarms.dev">contact@spiralarms.dev</a></p>
-        <p>Białystok, Poland</p>
+    <section class="app">
+      <img src="/personalreader/icon.svg" width="84" height="84" alt="">
+      <div class="app-title">
+        <h2>PersonalReader</h2>
+        <span class="status">Closed testing</span>
       </div>
+      <p>Read books in a new language on Android. Look up words, translate sentences, and keep notes between the lines.</p>
+      <nav>
+        <a href="/personalreader/privacy.html" hreflang="en">App privacy</a>
+        <a href="/personalreader/terms.html" hreflang="en">Terms of use</a>
+      </nav>
+      <a class="action" href="/personalreader/first-steps.html">First steps
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+      </a>
     </section>
   </main>
 
-  <footer class="site">
-    <div class="wrap">
-      <nav><a href="privacy.html">Privacy policy</a><a href="privacy.html#pl">Polityka prywatności</a></nav>
-      <p>SpiralArms is a brand of Serguei Yanush, sole proprietor (jednoosobowa działalność gospodarcza) registered in CEIDG.</p>
-      <p>ul. Wasilkowska 47A/16, 15-117 Białystok, Poland · NIP: PL9662167614 · REGON: 523092610</p>
-      <p>© 2026 Serguei Yanush</p>
-    </div>
+  <footer class="wrap">
+    <span>© 2026 SpiralArms</span>
+    <nav><a href="/privacy.html">Website privacy</a></nav>
+    <details>
+      <summary>Business details</summary>
+      <div lang="en" data-nosnippet>
+        <p>SpiralArms is a brand of Serguei Yanush, sole proprietor (jednoosobowa działalność gospodarcza) registered in CEIDG.</p>
+        <p>ul. Wasilkowska 47A/16, 15-117 Białystok, Poland · NIP: PL9662167614 · REGON: 523092610</p>
+        <a href="mailto:contact@spiralarms.dev">contact@spiralarms.dev</a>
+      </div>
+    </details>
   </footer>
 </body>
 </html>

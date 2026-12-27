@@ -8,10 +8,39 @@
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <header class="site">
-    <div class="wrap">
-      <a class="brand" href="/"><img src="logo.svg" alt="">SpiralArms</a>
+<body class="policy">
+  <header class="wrap english">
+    <a class="brand" href="/"><img src="/logo.svg" alt="">SpiralArms</a>
+    <div class="tools">
+      <a class="contact" href="mailto:contact@spiralarms.dev" aria-label="Contact">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
+        <span>Contact</span>
+      </a>
+      <button class="switch" popovertarget="languages" aria-label="Language">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+        EN
+      </button>
+      <nav id="languages" popover aria-label="Language">
+        <a lang="en" hreflang="en" href="/privacy.html" aria-current="page">English</a>
+        <a lang="pl" hreflang="pl" href="/privacy.html#pl">Polski</a>
+      </nav>
+    </div>
+  </header>
+  <header class="wrap polish" lang="pl">
+    <a class="brand" href="/index.pl.html"><img src="/logo.svg" alt="">SpiralArms</a>
+    <div class="tools">
+      <a class="contact" href="mailto:contact@spiralarms.dev" aria-label="Kontakt">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
+        <span>Kontakt</span>
+      </a>
+      <button class="switch" popovertarget="languages-pl" aria-label="Język">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+        PL
+      </button>
+      <nav id="languages-pl" popover aria-label="Język">
+        <a lang="en" hreflang="en" href="/privacy.html">English</a>
+        <a lang="pl" hreflang="pl" href="/privacy.html#pl" aria-current="page">Polski</a>
+      </nav>
     </div>
   </header>
 
@@ -19,7 +48,6 @@
     <article lang="en">
       <h1>Privacy policy</h1>
       <p class="updated">Last updated: 19 December 2026</p>
-      <p class="lang"><a href="#pl">Wersja polska poniżej</a></p>
 
       <p>This policy explains how personal data is processed when you visit <strong>spiralarms.dev</strong> or contact us. Each SpiralArms app has its own privacy policy, published on this site before the app is released.</p>
 
@@ -46,7 +74,6 @@
       <p>We will update this page when our practices change. The date at the top shows the latest version.</p>
     </article>
 
-    <hr>
 
     <article id="pl" lang="pl">
       <h1>Polityka prywatności</h1>
@@ -78,13 +105,17 @@
     </article>
   </main>
 
-  <footer class="site">
-    <div class="wrap">
-      <nav><a href="/">Home</a><a href="#pl">Polski</a></nav>
-      <p>SpiralArms is a brand of Serguei Yanush, sole proprietor (jednoosobowa działalność gospodarcza) registered in CEIDG.</p>
-      <p>ul. Wasilkowska 47A/16, 15-117 Białystok, Poland · NIP: PL9662167614 · REGON: 523092610</p>
-      <p>© 2026 Serguei Yanush</p>
-    </div>
+  <footer class="wrap">
+    <span>© 2026 SpiralArms</span>
+    <nav><a class="english" href="/">Home</a><a class="polish" lang="pl" href="/index.pl.html">Strona główna</a></nav>
+    <details>
+      <summary>Business details</summary>
+      <div lang="en" data-nosnippet>
+        <p>SpiralArms is a brand of Serguei Yanush, sole proprietor (jednoosobowa działalność gospodarcza) registered in CEIDG.</p>
+        <p>ul. Wasilkowska 47A/16, 15-117 Białystok, Poland · NIP: PL9662167614 · REGON: 523092610</p>
+        <a href="mailto:contact@spiralarms.dev">contact@spiralarms.dev</a>
+      </div>
+    </details>
   </footer>
 </body>
 </html>

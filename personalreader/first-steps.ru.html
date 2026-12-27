@@ -7,24 +7,29 @@
   <meta name="description" content="PersonalReader — приложение для Android, в котором читают книги на изучаемом языке: словарь, перевод и заметки прямо на странице. С чего начать.">
   <link rel="icon" href="../logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css">
-  <style>
-    article ol { padding-left: 1.4rem; }
-    article li { margin: 0.4rem 0; }
-    .pictures { display: flex; gap: 0.75rem; margin: 2rem 0 3rem; }
-    .pictures img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 0.75rem; }
-    .pictures a { flex: 1; }
-  </style>
 </head>
 <body>
-  <header class="site">
-    <div class="wrap">
-      <a class="brand" href="../"><img src="../logo.svg" alt="">SpiralArms</a>
+  <header class="wrap">
+    <a class="brand" href="/index.ru.html"><img src="/logo.svg" alt="">SpiralArms</a>
+    <div class="tools">
+      <a class="contact" href="mailto:contact@spiralarms.dev" aria-label="Связаться">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
+        <span>Связаться</span>
+      </a>
+      <button class="switch" popovertarget="languages" aria-label="Язык">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+        RU
+      </button>
+      <nav id="languages" popover aria-label="Язык">
+        <a lang="en" hreflang="en" href="/personalreader/first-steps.html">English</a>
+        <a lang="pl" hreflang="pl" href="/personalreader/first-steps.pl.html">Polski</a>
+        <a lang="ru" hreflang="ru" href="/personalreader/first-steps.ru.html" aria-current="page">Русский</a>
+      </nav>
     </div>
   </header>
 
   <main class="wrap">
-    <p class="lang"><a href="first-steps.html" lang="en">English</a> · Русский · <a href="first-steps.pl.html" lang="pl">Polski</a></p>
-    <section class="hero" style="margin-top: 0">
+    <section class="hero">
       <h1>PersonalReader</h1>
       <p>Приложение для Android, в котором читают книги на изучаемом языке. Любое слово на странице можно посмотреть в словаре или перевести, а заметка останется между строк.</p>
     </section>
@@ -35,11 +40,9 @@
       <a href="images/03-translate.png"><img src="images/03-translate.png" alt="Вкладка Translate с переводом предложения"></a>
     </div>
 
-    <section style="margin-bottom: 3rem">
+    <section class="testing">
       <h2>Как принять участие</h2>
-      <div class="card">
-        <p>PersonalReader проходит закрытое тестирование в Google Play. Чтобы участвовать, напишите на <a href="mailto:contact@spiralarms.dev">contact@spiralarms.dev</a> с того аккаунта Google, которым вы пользуетесь на телефоне.</p>
-      </div>
+      <p>PersonalReader проходит закрытое тестирование в Google Play. Следующий этап — открытое тестирование. Чтобы присоединиться сейчас, напишите на <a href="mailto:contact@spiralarms.dev">contact@spiralarms.dev</a> с того аккаунта Google, которым вы пользуетесь на телефоне.</p>
     </section>
 
     <article lang="ru">
@@ -88,13 +91,17 @@
     </article>
   </main>
 
-  <footer class="site">
-    <div class="wrap">
-      <nav><a href="../">Home</a><a href="privacy.html">Privacy policy</a></nav>
-      <p>SpiralArms is a brand of Serguei Yanush, sole proprietor (jednoosobowa działalność gospodarcza) registered in CEIDG.</p>
-      <p>ul. Wasilkowska 47A/16, 15-117 Białystok, Poland · NIP: PL9662167614 · REGON: 523092610</p>
-      <p>© 2026 Serguei Yanush</p>
-    </div>
+  <footer class="wrap">
+    <span>© 2026 SpiralArms</span>
+    <nav><a href="/index.ru.html">Главная</a><a href="privacy.html" hreflang="en">Конфиденциальность</a><a href="terms.html" hreflang="en">Условия использования</a></nav>
+    <details>
+      <summary>Реквизиты</summary>
+      <div lang="en" data-nosnippet>
+        <p>SpiralArms is a brand of Serguei Yanush, sole proprietor (jednoosobowa działalność gospodarcza) registered in CEIDG.</p>
+        <p>ul. Wasilkowska 47A/16, 15-117 Białystok, Poland · NIP: PL9662167614 · REGON: 523092610</p>
+        <a href="mailto:contact@spiralarms.dev">contact@spiralarms.dev</a>
+      </div>
+    </details>
   </footer>
 </body>
 </html>

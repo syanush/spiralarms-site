@@ -1,17 +1,20 @@
-Spanish-English dictionary
-==========================
+Dictionaries into English: Spanish, Polish, Russian
+===================================================
 
-wiktionary-es-en.zip explains Spanish words in English. It is a StarDict dictionary with 120,826 words, made for
-PersonalReader for Android; other dictionary programs that read StarDict can use it too.
+wiktionary-es-en.zip explains Spanish words in English (120,826 words), wiktionary-pl-en.zip Polish words (108,323)
+and wiktionary-ru-en.zip Russian words (64,854). They are StarDict dictionaries, made for PersonalReader for Android;
+other dictionary programs that read StarDict can use them too.
 
-Source: English Wiktionary (https://en.wiktionary.org/), by its contributors, in the extract that
+Source: English Wiktionary (https://en.wiktionary.org/), by its contributors, in the extracts that
 kaikki.org (https://kaikki.org/dictionary/) made with Wiktextract by Tatu Ylonen, dated 2026-10-30.
-Changes: only the Spanish entries were kept, with part of speech, gender, meanings, labels and at most one short
-example for each meaning. Pronunciation, word history, quotations and pages of plain inflected forms were left out.
-Where a word is also a form of another word, a link to that word was added.
+Changes: only the entries of the language were kept, with part of speech, gender, meanings, labels and at most one short
+example for each meaning; for Polish and Russian also the aspect of verbs, and for Russian the stress. Pronunciation,
+word history, quotations and pages of plain inflected forms were left out, and so were regional and medieval meanings of
+Polish words that have others. Where a word is also a form of another word, a link to that word was added. The Polish
+word "i" (and) was added.
 
 License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0),
 https://creativecommons.org/licenses/by-sa/4.0/
 
-wiktionary-es-en.json records the exact source and the SHA-256 of the file.
-Released apps check this file: never change it; put a new version in a new dated folder.
+The .json file beside each dictionary records its exact source and the SHA-256 of the .zip.
+Released apps check these files: never change them; put a new version in a new dated folder.

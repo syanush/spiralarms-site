@@ -22,7 +22,7 @@
   <main class="wrap">
     <article lang="en">
 <h1>PersonalReader privacy policy</h1>
-<p class="updated">Last updated: 26 December 2026</p>
+<p class="updated">Last updated: 28 December 2026</p>
 <p>This policy explains what PersonalReader for Android does with your data. It applies to the PersonalReader app
 distributed through Google Play (package <code>dev.spiralarms.personalreader</code>), published by Serguei Yanush under the
 SpiralArms brand. It is separate from the
@@ -39,7 +39,7 @@ and no tracking libraries.</li>
 <li>Your books, notes, reading positions, dictionaries and settings stay on your device. We never receive them.</li>
 <li>The app contacts other services only for what you use, such as AI notes, translation, Wiktionary lookups,
 catalogs or dictionary downloads. Those requests go directly to that service. An annotation editor opens on the
-tab you used last and can look up or translate at once (see below).</li>
+tab you used last and can send its request at once (see below).</li>
 <li>API keys you save are encrypted on your device and are never copied into the reading folder or backups.</li>
 <li>Android's automatic backup and device-to-device transfer are disabled for the app's private data.</li>
 </ul>
@@ -109,9 +109,9 @@ the <a href="https://spiralarms.dev/privacy.html">website privacy policy</a> app
 <p>Network use follows from what you do, for example asking for an AI note, translating, looking up a word, browsing
 a catalog or adding a dictionary. Three requests can start without another tap:</p>
 <ul>
-<li><strong>The tab you used last.</strong> An annotation editor opens on the tab you used last: <strong>Translate</strong> sends the selected words to
-MyMemory, unless you chose an AI model last, and <strong>Look up</strong> can ask Wiktionary when it is on. An AI model is asked only after you tap
-a prompt, a translator or a tab. This happens before you save, and Cancel does not take a request back. To open the editor without a request,
+<li><strong>The tab you used last.</strong> An annotation editor opens on the tab you used last: <strong>Prompt</strong> asks your AI model about the
+selected words, <strong>Translate</strong> translates them with the translator you chose last, and <strong>Look up</strong> can ask Wiktionary when
+it is on. This happens before you save, and Cancel does not take a request back. To open the editor without a request,
 tap the open tab once, which hides it: the next editor opens without one.</li>
 <li><strong>Word forms</strong>, only if you allowed it: with <strong>Always download word forms</strong> on, Look up gets the word forms of a new
 language by itself. It still asks about large files.</li>
@@ -146,7 +146,7 @@ models.</li>
 <tr>
 <td>Look up and base forms</td>
 <td>The looked-up word or words</td>
-<td>Wiktionary (<code>&lt;language&gt;.wiktionary.org</code>, or the English Wiktionary as a fallback)</td>
+<td>Wiktionary: the English edition (<code>en.wiktionary.org</code>), the edition of the text's language or of your Translate language (<code>&lt;language&gt;.wiktionary.org</code>), or both</td>
 </tr>
 <tr>
 <td>Browsing catalogs</td>
@@ -159,9 +159,9 @@ models.</li>
 <td>The hosts you enter or that a list names</td>
 </tr>
 <tr>
-<td>A free dictionary for English, French, German or Spanish, after you agree</td>
+<td>A free dictionary for English, French, German, Polish, Russian or Spanish, after you agree</td>
 <td>A request for the file of the two languages, without the word you looked up</td>
-<td>WikDict (<code>download.wikdict.com</code>)</td>
+<td>WikDict (<code>download.wikdict.com</code>), or our website (<code>spiralarms.dev</code>) for Spanish, Polish and Russian into English and Polish into Russian</td>
 </tr>
 <tr>
 <td>Word forms for Look up, after you agree or once you allow it for every language</td>
@@ -173,7 +173,7 @@ models.</li>
 <p>As with any internet request, the recipient also sees your connection's IP address, the time, the requested path
 and parameters, and request headers such as User-Agent. One action can make several follow-up requests, for
 example redirects, loading a cover, or retrying a lookup in another Wiktionary edition.</p>
-<p>The word forms for Latin and Esperanto come from our own website. Such a request names the file and never your word;
+<p>The word forms for Latin and Esperanto and the dictionaries from Spanish, Polish and Russian into English and from Polish into Russian come from our own website. Such a request names the file and never your word;
 the <a href="https://spiralarms.dev/privacy.html">website privacy policy</a> says what our hosting provider sees. Every other
 recipient is a separate service with its own terms and privacy policy. We do not operate these services, do
 not receive a copy of what you send them, and cannot delete data held by them. Please read their policies before
